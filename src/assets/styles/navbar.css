@@ -1,0 +1,28 @@
+.navbar-custom {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  backdrop-filter: blur(10px);
+  background: rgba(0, 0, 0, 0.6);
+}
+
+.nav-link {
+  position: relative;
+  margin-left: 15px;
+  color: white !important;
+}
+
+.nav-link::after {
+  content: "";
+  position: absolute;
+  width: 0%;
+  height: 2px;
+  left: 0;
+  bottom: 0;
+  background: #28a745;
+  transition: 0.3s;
+}
+
+.nav-link:hover::after {
+  width: 100%;
+}

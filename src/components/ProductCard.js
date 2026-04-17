@@ -1,14 +1,15 @@
 import React from "react";
+import "../assets/styles/product.css";
 
 function ProductCard({ title, description }) {
   return (
     <div className="col-md-4 mb-4">
-      <div className="card shadow">
-        <div className="card-body text-center">
-          <h5 className="card-title">{title}</h5>
-          <p className="card-text">{description}</p>
-          <button className="btn btn-success">Enquire Now</button>
-        </div>
+      <div className="card product-card h-100 text-center p-3">
+        <h5 className="mt-2">{title}</h5>
+        <p>{description}</p>
+        <button className="btn btn-outline-success">
+          Enquire Now
+        </button>
       </div>
     </div>
   );

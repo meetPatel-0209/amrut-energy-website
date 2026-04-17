@@ -1,10 +1,11 @@
 import React from "react";
+import "../assets/styles/navbar.css";
 
 function Navbar() {
   return (
-    <nav className="navbar navbar-expand-lg navbar-dark bg-dark">
+    <nav className="navbar navbar-expand-lg navbar-dark navbar-custom">
       <div className="container">
-        <a className="navbar-brand" href="/">Amrut Energy</a>
+        <a className="navbar-brand fw-bold" href="/">Amrut Energy</a>
 
         <button className="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#nav">
           <span className="navbar-toggler-icon"></span>
