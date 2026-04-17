@@ -1,6 +1,7 @@
 import Navbar from "./components/Navbar";
 import Hero from "./components/Hero";
 import Products from "./pages/Products";
+import WhyChooseUs from "./components/WhyChooseUs";
 
 function App() {
   return (
@@ -8,6 +9,7 @@ function App() {
       <Navbar />
       <Hero />
       <Products />
+      <WhyChooseUs />
     </div>
   );
 }
