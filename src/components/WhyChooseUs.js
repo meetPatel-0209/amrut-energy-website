@@ -2,7 +2,7 @@ import React from "react";
 
 function WhyChooseUs() {
   return (
-    <div className="container mt-5">
+    <div className="container mt-5" data-aos="fade-right">
       <h2 className="text-center mb-4">Why Choose Us</h2>
 
       <div className="row text-center">

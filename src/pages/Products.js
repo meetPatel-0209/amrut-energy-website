@@ -6,7 +6,7 @@ function Products() {
     <div className="container mt-5">
       <h2 className="text-center mb-4">Our Products</h2>
 
-      <div className="row">
+      <div className="row" data-aos="fade-up">
         <ProductCard 
           title="Solar Water Pump"
           description="Efficient solar-powered pumps for agriculture."

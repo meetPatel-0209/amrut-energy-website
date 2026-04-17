@@ -18,7 +18,7 @@ function Contact() {
   };
 
   return (
-    <div className="container mt-5">
+    <div className="container mt-5" data-aos="zoom-in">
       <h2 className="text-center mb-4">Contact Us</h2>
 
       <form onSubmit={handleSubmit} className="col-md-6 mx-auto">
