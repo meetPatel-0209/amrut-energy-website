@@ -6,6 +6,7 @@ import Hero from "./components/Hero";
 import Products from "./pages/Products";
 import WhyChooseUs from "./components/WhyChooseUs";
 import Contact from "./components/Contact";
+import Footer from "./components/Footer";
 
 function App() {
 
@@ -22,6 +23,7 @@ function App() {
       <Products />
       <WhyChooseUs />
       <Contact />
+      <Footer />
     </div>
   );
 }
