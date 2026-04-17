@@ -1,11 +1,13 @@
 import Navbar from "./components/Navbar";
 import Hero from "./components/Hero";
+import Products from "./pages/Products";
 
 function App() {
   return (
     <div>
       <Navbar />
       <Hero />
+      <Products />
     </div>
   );
 }
